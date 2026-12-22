@@ -1,0 +1,11 @@
+PREFAB Player.prefab components=6
+PREFAB Item.prefab components=10
+PREFAB Hazard.prefab components=5
+PREFAB Button.prefab components=10
+SCENE Student play=False player=Player hud=Canvas indices=0,1,2,3,4,5
+REOPEN OK Assets/Scenes/Student.unity variantNumber=10 items=6
+ROBOT BUILD Succeeded errors=0
+MOVE 0 (-6.50, 1.00)
+MOVE 3 (3.80, 1.00)
+MOVE 0 (3.80, 2.30)
+MOVE 3 (5.90, 2.30)
